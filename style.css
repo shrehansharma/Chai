@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.navbar {
+    background-color: #3B2A21;
+    text-align: center;
+    padding: 1.5rem;
+}
+.logo {
+    color: #f5c16c;
+    font-weight: bold;
+    font-size: xx-large;
+    margin: 7rem;
+}
+.nav-links a{
+    text-decoration: none;
+    color: aliceblue;
+    text-transform: uppercase;
+    margin: 8px;
+    border: 1px #f5c16c solid;
+    border-radius: 28px;
+    padding: 10px;
+}
+.hero {
+    background-color: #c8742f;
+    height: 80vh;
+    text-align: center;
+    padding: 25vh;
+    color: white;
+}
+.hero-small {
+    font-size: xx-large;
+    font-style: italic;
+}
+.hero-title {
+    text-transform: uppercase;
+    font-size: 150px;
+}
+.hero-text {
+    padding-bottom: 30px;
+    font-size: large;
+    font-style: italic;
+    letter-spacing: 1.5px;
+}
+.btn {
+    text-decoration: solid;
+    color: white;
+    border: 3px aliceblue solid;
+    border-radius: 30px;
+    background-color: black;
+    padding: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding-left: 50px;
+    padding-right: 50px;
+    font-size: 20px;
+}
+#about {
+    background-color: #fffaf3;
+    text-align: center ;
+    padding: 6rem 5%;
+    margin-bottom: 20px;
+}
+.section-title {
+    border-bottom: #c9742f solid;
+    padding-bottom: 15px;
+    max-width: 350px;
+    margin: 20px auto;
+    
+}
+.about-text {
+    max-width: 800px;
+    margin: auto;
+}
+.section {
+    text-align: center;
+}
+#menu {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px 24px;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+#menu .section-title {
+    grid-column: 1 / -1;
+}
+.card {
+  width: 100%;
+  margin: 0;
+  padding: 1.5rem;
+  border: 2px solid #e0c3a0;
+  border-radius: 16px;
+  background-color: white;
+}
+
+@media (max-width: 800px) {
+  #menu {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  #menu {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1rem;      
+  border: 3px dashed #c8742f;
+  border-radius: 50%;        
+  background-color: #fff3e0;
+  font-size: 2.5rem;
+  line-height: 74px;         
+}
+.card-title {
+  margin: 0;
+  font-size: 1.2rem;
+  font-variant: small-caps;
+}
+
+.card-text {
+  min-height: 3.2em;          
+  font-size: 0.9rem;
+  color: #6b5444;
+}
+
+.price {
+  display: inline-block;
+  padding: 0.3em 1em;
+  border-radius: 8px;
+  background-color: #3b2a20;
+  color: #f5c16c;
+  font-weight: bold;
+}
+
+.sold-out {
+  display: none;
+}
+.offer {
+    background-color: #f5c16c;
+    text-align: center;
+    padding: 30px;
+    border-bottom: #3a2a1f dotted 5px;
+    border-top: #3a2a1f dotted 5px;
+}
+#reviews {
+    padding: 55px;
+}
+.review {
+  margin: 0 0 1rem;
+  padding: 0.8rem;
+  border-left: 5px solid #f5c16c;
+  background-color: #fffaf3;
+  font-style: italic;
+}
+.reviews-box {
+  width: 90%;
+  max-width: 600px;
+  height: 250px;              
+  overflow: scroll;           
+  margin: 0 auto;
+  padding: 1rem;
+  border: 3px double #c8742f;
+  border-radius: 12px;
+  background-color: white;
+  text-align: left;
+}
+.reviewer {
+  font-style: normal;
+  font-weight: bold;
+  color: #c8742f;
+}
+.info-box {
+  display: inline-block;
+  vertical-align: top;
+  width: 28%;
+  min-width: 220px;
+  margin: 0.8rem;
+  padding: 1.5rem;
+  border: 2px solid #3b2a20;
+  border-radius: 12px;
+  background-color:white;
+}
+
+.info-title {
+  margin-top: 0;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.closed {
+  color: #b3261e;
+  font-weight: bold;
+}
+.secret {
+  visibility: hidden;
+}
+#contact {
+    background-color: #f6e6d3;
+    padding: 30px;
+}
+.footer {
+    background-color: #3a2a1f;
+    padding: 10px;
+}
+#foot {
+    text-align: center;
+    color: #f5c16c;
+}
